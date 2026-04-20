@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@plugin "daisyui";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+body{
+     min-height:100vh;
+     background-color:white ;
+     font-family: "Urbanist", sans-serif;
+}
+
+/* Arrow buttons */
+.slick-prev,
+.slick-next {
+    display: block !important;
+    z-index:1;
+    width: 40px;
+    height: 40px;
+    background-color: #3b82f6 !important; /* blue color */
+    border-radius: 50%;
+}
+
+.slick-prev {
+    left: -15px !important;
+}
+
+.slick-next {
+    right: -15px !important;
+}
+
+/* Arrow icons inside */
+.slick-prev:before,
+.slick-next:before {
+    font-size: 20px !important;
+    color: white !important;
+    opacity: 1 !important;
+}
+
+.slick-slide {
+     position: static;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+.slick-slide > div {
+    width: 100%;
+    display: flex !important;
+    justify-content: center !important;
+}
+
+.slick-slide > div {
+    padding: 0 10px;  /* 👈 gap between each card */
+}
+
+.slick-list {
+    margin: 0 -10px;  /* 👈 compensate for the padding */
+}
+
+.slick-slide > div {
+    padding: 0 10px !important;
+}
+
+.slick-list {
+    margin: 0 -10px !important;
+}
+
